@@ -5,18 +5,7 @@ MSBrew is an AI-powered networking platform created as part of the **6th Annual 
 
 Our team, **Definite2WIN (Group D2)**, designed this platform specifically for the **USC MSBA** community to facilitate coffee chats and professional connections. MSBrew matches students with mentors based on shared interests, goals, and language preferences, ensuring a smooth, accessible networking experience.
 
-## Team Members
-
-* **Yi-Hua Huang**
-* **Rajvir Clair**
-* **Jimmy He**
-* **Jingya Hu**
-* **Eva Wen**
-* **Cason Chen**
-* **Islam Sultan**
-* **Yuxin Zheng**
-
-## Problem Statement
+## Business Needs and Ideation
 
 Through our research and survey, we identified several key challenges MSBA students face when it comes to networking:
 
@@ -42,6 +31,9 @@ MSBrew is designed to solve these challenges by creating a seamless platform for
 
 ## How It Works
 
+### Wireframe
+<img width="930" height="415" alt="截圖 2025-10-02 下午4 59 51" src="https://github.com/user-attachments/assets/3193a6e1-4014-4274-b52b-131c184ebea5" />
+
 The platform is designed to provide an intuitive and streamlined experience from sign-up to post-chat follow-up:
 
 1. **Sign-up & Profile Setup**:
@@ -58,6 +50,14 @@ The platform is designed to provide an intuitive and streamlined experience from
 
 5. **Post-Meeting Follow-up**:
    After the meeting, users are encouraged to provide feedback on their experience. The platform tracks interactions and suggests additional connections based on feedback.
+
+### Figma 
+<img width="1417" height="767" alt="截圖 2025-10-02 下午5 00 45" src="https://github.com/user-attachments/assets/7c79cc01-a65b-4371-a895-684759cb59c8" />
+<img width="1408" height="768" alt="截圖 2025-10-02 下午5 01 22" src="https://github.com/user-attachments/assets/1780540d-fd9f-4eeb-9635-62ddbfd07c66" />
+<img width="1428" height="797" alt="截圖 2025-10-02 下午5 01 40" src="https://github.com/user-attachments/assets/1deb55d9-5423-4916-9392-f2378bb4ef0c" />
+<img width="1444" height="803" alt="截圖 2025-10-02 下午5 02 01" src="https://github.com/user-attachments/assets/e8157b2f-bfec-428e-a6eb-3b3e1ab16334" />
+<img width="1448" height="807" alt="截圖 2025-10-02 下午5 02 35" src="https://github.com/user-attachments/assets/900e3a84-d0db-4d66-ad33-65fede531741" />
+
 
 ## Implementation Roadmap
 
@@ -108,12 +108,3 @@ The success of MSBrew will be measured using the following KPIs:
 * **Platform Expansion**: Expand the platform to other graduate programs at USC and beyond.
 * **Recruiter Access**: Allow recruiters to access the platform and find candidates based on their activity and willingness to help others.
 
-## Getting Started
-
-To get started with MSBrew, follow these steps:
-
-1. **Sign-up**: Create a user profile.
-2. **Connect**: Receive personalized mentor/mentee recommendations.
-3. **Schedule**: Book a coffee chat with your selected mentor.
-4. **Meet**: Attend the coffee chat and start building your network.
-5. **Follow-Up**: After your chat, leave feedback and continue networking.
